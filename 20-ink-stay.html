@@ -1,0 +1,45 @@
+<!doctype html><html lang="ja" class="js"><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ショートステイ</title><style>/* 高寿園 使用色の段  m2 = −2 / m1 = −1  黄色の−1は文字使用不可 */
+:root{
+  --kj-rm2:#391a19;
+  --kj-rm1:#733b3a;
+  --kj-r0:#dd7875;
+  --kj-r1:#eeaca8;
+  --kj-r2:#f6ccc9;
+  --kj-r3:#fadfdd;
+  --kj-ym1:#857d4c;
+  --kj-y0:#fff097;
+  --kj-y1:#fff6c1;
+  --kj-y2:#fffada;
+  --kj-y3:#fffdf1;
+  --kj-bm2:#092b3a;
+  --kj-bm1:#1b5b76;
+  --kj-b0:#3db1e3;
+  --kj-b1:#92d0ef;
+  --kj-b2:#bde2f6;
+  --kj-b3:#d6edf9;
+  --kj-b4:#e6f4fc;
+}
+
+:root{--white:#fff;--blue:#1b5b76;--yellow:#fff097}*{box-sizing:border-box}body{margin:0;overflow:hidden;display:grid;place-items:center;height:100vh;font-family:sans-serif}main{width:min(89vw,126.13vh)}.kj { position: relative; display: block; }
+.js .kj.shown { transition: opacity 0.52s ease-out; }
+.kj { transition: scale 0.618s cubic-bezier(0.34, 1.56, 0.64, 1); }
+.js .kj.shown { transition-duration: 0.67s; }
+.js main .scene-art > .kj.shown { translate: 0px; transition: opacity 1s 0.12s, translate 1s cubic-bezier(0.2, 0.7, 0.2, 1) 0.12s, scale 0.618s cubic-bezier(0.34, 1.56, 0.64, 1); }
+.scene-art > .kj.ink-scene { aspect-ratio: 220 / 150; line-height: 0; }
+.ink-scene .act { transform-box: fill-box; transform-origin: center center; animation: var(--motion) var(--period,4.6s) ease-in-out var(--phase,0s) infinite paused; }
+.ink-scene.shown.live .act { animation-play-state: running; }
+.ink-scene .sleep { --motion: ink-rest; --period: 4.9s; }
+.ink-scene .quilt { --motion: ink-breathe; --period: 4.9s; transform-origin: center bottom; }
+.ink-scene .moonlight, .ink-scene .speak { --motion: ink-float; --period: 5.5s; }
+.scene-art > .kj { width: 100%; display: block; position: relative; isolation: isolate; }
+@keyframes ink-rest { 
+  50% { transform: translateY(-1.3px); }
+}
+@keyframes ink-breathe { 
+  50% { transform: scaleY(1.085); }
+}
+@keyframes ink-float { 
+  50% { transform: translateY(-4px) rotate(4deg); }
+}
+
+main .scene-art,main .visit-pin{position:relative!important;display:block!important;inset:auto!important;width:100%!important;height:auto!important;overflow:visible!important;opacity:1!important;visibility:visible!important}main .scene-art>.kj{position:relative!important;width:100%!important;max-width:none!important;height:auto!important;inset:auto!important;display:block!important;opacity:1!important}main .kj>svg:not(.fxl){display:block;width:100%;height:auto}@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}#hero-title .ch,#hero-title>span{opacity:1!important;transform:none!important;clip-path:none!important}}</style><body class="home"><main ><div class="stage"><div class="scene-art"><span class="kj ink-scene ink-stay shown live"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 150" fill="#fff" stroke="#dd7875" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" style="display:block;width:100%;height:auto"><g transform="translate(39 41) rotate(0) scale(1 1)"><g class="act moonlight"><path d="M6-17A18 18 0 1 0 17 7Q-7 10 6-17Z" fill="#fff097"></path><path d="M19-19v10M14-14h10M-20 8v8M-24 12h8" fill="none"></path></g></g><rect x="105" y="14" width="73" height="54" rx="2" fill="#bde2f6"></rect><path d="M141 14v54M105 41h73" fill="none"></path><g transform="translate(42 115) rotate(0) scale(1.25 1.25)"><rect x="1" y="-15" width="122" height="15" rx="7" fill="#fff"></rect><path d="M0-36v42h124v-32h-7v24H7v-34Z" fill="#f6ccc9"></path><path d="M4 6v10M120 6v10" fill="none"></path><rect x="10" y="-23" width="37" height="17" rx="8" fill="#fff"></rect><g class="act sleep"><circle cx="31" cy="-28" r="15" fill="#fff"></circle><path d="M17-25q-8-17 8-17q12-8 20 9l-13-3-7 6Z" fill="#fff"></path><path d="M26-28q3 4 5 0M36-28q3 4 5 0M31-21h5" fill="none"></path></g><g class="act quilt"><path d="M40-7Q36-42 81-34Q110-32 114-7Z" fill="#bde2f6"></path><path d="M56-34q-9 8-7 27M62-35q-9 7-7 28" fill="none"></path></g></g><g transform="translate(33 130) rotate(0) scale(1 1)"><rect x="-8" y="-37" width="16" height="12" rx="2" fill="#fff"></rect><rect x="-20" y="-30" width="40" height="31" rx="5" fill="#fff097"></rect><path d="M-12-30V0M12-30V0" fill="none"></path><rect x="-5" y="-20" width="11" height="8" rx="2" fill="#f6ccc9"></rect><circle cx="-13" cy="4" r="2" fill="#dd7875"></circle><circle cx="13" cy="4" r="2" fill="#dd7875"></circle></g></svg></span></div></div></main></body></html>

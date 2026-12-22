@@ -1,0 +1,63 @@
+<!doctype html><html lang="ja" class="js"><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><meta name="viewport" content="width=device-width,initial-scale=1"><title>縦書きコピー</title><style>/* 高寿園 使用色の段  m2 = −2 / m1 = −1  黄色の−1は文字使用不可 */
+:root{
+  --kj-rm2:#391a19;
+  --kj-rm1:#733b3a;
+  --kj-r0:#dd7875;
+  --kj-r1:#eeaca8;
+  --kj-r2:#f6ccc9;
+  --kj-r3:#fadfdd;
+  --kj-ym1:#857d4c;
+  --kj-y0:#fff097;
+  --kj-y1:#fff6c1;
+  --kj-y2:#fffada;
+  --kj-y3:#fffdf1;
+  --kj-bm2:#092b3a;
+  --kj-bm1:#1b5b76;
+  --kj-b0:#3db1e3;
+  --kj-b1:#92d0ef;
+  --kj-b2:#bde2f6;
+  --kj-b3:#d6edf9;
+  --kj-b4:#e6f4fc;
+}
+
+:root{--white:#fff;--blue:#1b5b76;--yellow:#fff097}*{box-sizing:border-box}body{margin:0;overflow:hidden;display:grid;place-items:center;height:100vh;font-family:sans-serif}main{width:min(89vw,46.44vh)}.hero-copy { position: relative; z-index: 2; margin: 0px; display: flex; flex-direction: column; align-items: flex-start; gap: 9px; font-family: var(--f-maru); font-weight: 700; color: var(--blue); font-size: calc(14.6px + 9px * var(--md) + 14.5px * var(--lg)); line-height: 1; --ls: .236em; }
+.hero-copy { flex-direction: row-reverse; align-items: flex-start; gap: 9px; }
+.hero-copy > span { writing-mode: vertical-rl; background: var(--white); padding: 1em 0.618em; box-shadow: rgba(57, 26, 25, 0.06) 0px 2px 18px; line-height: 1; }
+.hero-copy > span:nth-child(2) { margin-top: 0px; }
+.hero-copy { position: absolute; margin: 0px; left: 4%; top: 61.7px; flex-direction: row-reverse; gap: 14.6px; }
+.hero-copy > span { writing-mode: vertical-rl; }
+.hero-copy > span:nth-child(2) { margin-left: 0px; margin-top: 2.618em; }
+.hero-copy { left: 6%; top: 38.1px; }
+.js .hero-copy > span { clip-path: inset(0px -38.1px 100%); }
+.js .hero-copy .ch { display: inline-block; opacity: 0; transform: translateY(-0.618em); }
+.js .hero-copy.in > span { animation: 1s cubic-bezier(0.2, 0.7, 0.2, 1) 0s 1 normal forwards running copy-open; }
+.js .hero-copy.in > span:nth-child(2) { animation-delay: 0.618s; }
+.js .hero-copy.in .ch { animation-duration: 0.618s; animation-timing-function: cubic-bezier(0.2, 0.7, 0.2, 1); animation-iteration-count: 1; animation-direction: normal; animation-fill-mode: forwards; animation-play-state: running; animation-name: copy-ch; animation-timeline: auto; animation-range: normal; animation-delay: calc(var(--d) * 1s); }
+.opening h1.hero-copy { transform: none; letter-spacing: 0.16em; font-size: clamp(25px, 2.65vw, 38px); white-space: nowrap; text-align: left; width: auto; font-family: var(--f-maru); color: var(--blue); }
+.opening h1.hero-copy span { letter-spacing: inherit; font-size: inherit; }
+.opening .hero-copy span.nw { display: inline; padding: 0px; margin: 0px; }
+.opening h1.hero-copy { inset: auto; font-size: clamp(15px, 4.5vw, 22px); }
+.home .opening h1.hero-copy { letter-spacing: 0.205em; font-weight: 700; }
+.home .opening h1.hero-copy { left: 1%; top: 46px; font-size: min(2.6vw, 38px); }
+.home .opening h1.hero-copy > span:nth-child(2) { margin-top: 2.5em; }
+.home .opening h1.hero-copy { font-size: clamp(14px, 3.9vw, 20px); letter-spacing: 0.2em; }
+.home .opening h1.hero-copy { left: 0px; }
+.home .opening h1.hero-copy .ch { padding: 0px; margin: 0px; line-height: 1; }
+.home .opening h1.hero-copy > span { padding: 1em 0.68em 0.8em; text-align: center; }
+.home .opening h1.hero-copy { position: relative; inset: auto; flex: 0 0 auto; gap: 0.38em; margin: 0px; font-size: min(2.6vw, 38px, max(25px, 4svh)); }
+.home .opening h1.hero-copy { font-size: min(2.6vw,38px,max(25px,calc(var(--opening-h,100svh)*.04))); }
+.js .hero-copy.in > span { animation-duration: 0.78s; }
+.js .hero-copy.in > span:nth-child(2) { animation-delay: 0.2s; }
+.js .hero-copy.in .ch { animation-duration: 0.55s; }
+
+@keyframes copy-open { 
+  100% { clip-path: inset(-38.1px); }
+}
+@keyframes copy-ch { 
+  100% { opacity: 1; transform: none; }
+}
+
+main .scene-art,main .visit-pin{position:relative!important;display:block!important;inset:auto!important;width:100%!important;height:auto!important;overflow:visible!important;opacity:1!important;visibility:visible!important}main .scene-art>.kj{position:relative!important;width:100%!important;max-width:none!important;height:auto!important;inset:auto!important;display:block!important;opacity:1!important}main .kj>svg:not(.fxl){display:block;width:100%;height:auto}.opening{background:none!important;padding:0!important;min-height:0!important}#hero-title{position:static;display:flex;justify-content:center;margin:0;font-size:min(12vw,5.4vh);line-height:1;gap:.45em;color:#1b5b76;font-weight:700}#hero-title>span:nth-child(2){margin-top:2.5em}@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}#hero-title .ch,#hero-title>span{opacity:1!important;transform:none!important;clip-path:none!important}}</style><body class="home"><main ><div class="stage"><div class="opening"><h1 class="hero-copy in" id="hero-title">
+      <span><span class="ch" style="--d: 0.040;">自</span><span class="ch" style="--d: 0.085;">分</span><span class="ch" style="--d: 0.130;">の</span><span class="nw"><span class="ch" style="--d: 0.175;">「</span><span class="ch" style="--d: 0.220;">ハ</span><span class="ch" style="--d: 0.265;">タ</span><span class="ch" style="--d: 0.310;">ラ</span><span class="ch" style="--d: 0.355;">ク</span><span class="ch" style="--d: 0.400;">」</span></span><span class="ch" style="--d: 0.445;">は</span><span class="ch" style="--d: 0.490;">、</span></span>
+      <span><span class="ch" style="--d: 0.240;">自</span><span class="ch" style="--d: 0.285;">分</span><span class="ch" style="--d: 0.330;">で</span><span class="ch" style="--d: 0.375;">つ</span><span class="ch" style="--d: 0.420;">く</span><span class="ch" style="--d: 0.465;">る</span><span class="ch" style="--d: 0.510;">。</span></span>
+      </h1></div></div></main></body></html>

@@ -1,0 +1,69 @@
+<!doctype html><html lang="ja" class="js"><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><meta name="viewport" content="width=device-width,initial-scale=1"><title>53通りの時計</title><style>/* 高寿園 使用色の段  m2 = −2 / m1 = −1  黄色の−1は文字使用不可 */
+:root{
+  --kj-rm2:#391a19;
+  --kj-rm1:#733b3a;
+  --kj-r0:#dd7875;
+  --kj-r1:#eeaca8;
+  --kj-r2:#f6ccc9;
+  --kj-r3:#fadfdd;
+  --kj-ym1:#857d4c;
+  --kj-y0:#fff097;
+  --kj-y1:#fff6c1;
+  --kj-y2:#fffada;
+  --kj-y3:#fffdf1;
+  --kj-bm2:#092b3a;
+  --kj-bm1:#1b5b76;
+  --kj-b0:#3db1e3;
+  --kj-b1:#92d0ef;
+  --kj-b2:#bde2f6;
+  --kj-b3:#d6edf9;
+  --kj-b4:#e6f4fc;
+}
+
+:root{--white:#fff;--blue:#1b5b76;--yellow:#fff097}*{box-sizing:border-box}body{margin:0;overflow:hidden;display:grid;place-items:center;height:100vh;font-family:sans-serif}main{width:min(89vw,86.00vh)}.clock-image { position: relative; grid-area: 1 / 2 / 3 / 3; place-self: center; width: clamp(246px, 21vw, 308px); }
+.clock-image img { width: 100%; height: auto; }
+#work .clock-image .bird { left: 88%; top: 9%; width: 19%; transform: rotate(-12deg); }
+.clock-image { width: clamp(176px, 51vw, 220px); margin-top: 18px; }
+#work .clock-image { width: clamp(222px, 18vw, 268px); }
+#work .clock-image { width: clamp(156px, 44vw, 193px); margin-top: 13px; }
+#work .clock-image { width: clamp(272px, 22vw, 322px); }
+#work .clock-image .bird { width: 18%; left: 87%; top: 6%; }
+#work .clock-image { width: min(76%, 266px); margin: 16px auto 0px; }
+.ko-arrive { animation: ko-appear .88s cubic-bezier(.22,.62,.28,1) var(--ko-delay,0ms) backwards; }
+#work .clock-image img { display: block; width: 100%; height: auto; }
+#work .clock-image img:not(.clock-dial) { position: absolute; inset: 0px; pointer-events: none; }
+.ko-arrive { --ko-distance: 10px; animation-duration: 0.62s; animation-timing-function: cubic-bezier(0.2, 0.58, 0.23, 1); }
+.ko-arrive.clock-image { animation: auto ease 0s 1 normal none running none; }
+.ko-arrive .clock-dial { animation: 1.12s cubic-bezier(0.21, 0.65, 0.21, 1) 0s 1 normal backwards running ko-turn; }
+.ko-arrive .clock-label { animation: 0.76s ease-out 0.28s 1 normal backwards running ko-appear; --ko-distance: 7px; }
+.ko-arrive .clock-number { animation: 0.82s cubic-bezier(0.17, 0.76, 0.27, 1) 0.43s 1 normal backwards running ko-count; }
+.ko-arrive .clock-line { transform-origin: 27% 53%; animation: 0.63s ease-in-out 0.78s 1 normal backwards running ko-underline; }
+.ko-arrive .bird, .ko-arrive .bn-bird, dialog[open] .bn-bird { animation: 1.18s cubic-bezier(0.2, 0.57, 0.32, 1) 0.16s 1 normal backwards running bird-enter !important; }
+#work .ko-arrive.clock-image .bird { animation-delay: 0.48s !important; }
+.home :is(.plan.values-start, #worklife, #body, #local, #jobs, #entry, #work, #career, #oneday, #people, #faq)::before, .home main .voice-wave, .home main :is(.sec-title, .values-title, #voices-title, .care-intro, .clock-image) .bird, .home main .bloom, .home main .hill-view, .home main .sprig, .home main .faq-sky, .home main .faq-land, .home main #jobs .hire-top::before, .home main #jobs .hire-top::after { display: none; }
+.ko-arrive { animation-duration: 0.78s; }
+.ko-arrive .clock-dial { animation-duration: 1.36s; }
+.ko-arrive .clock-label { animation-duration: 0.94s; }
+.ko-arrive .clock-number { animation-duration: 1s; }
+.ko-arrive .clock-line { animation-duration: 0.78s; }
+.ko-arrive .bird, .ko-arrive .bn-bird { animation-duration: 1.3s !important; }
+@keyframes ko-appear { 
+  0% { opacity: 0; translate: 0 var(--ko-distance,18px); }
+  100% { opacity: 1; translate: 0px; }
+}
+@keyframes ko-turn { 
+  0% { rotate: -38deg; scale: 0.9; opacity: 0; }
+}
+@keyframes ko-count { 
+  0% { scale: 0.73; translate: 0px 9px; opacity: 0; }
+}
+@keyframes ko-underline { 
+  0% { scale: 0 1; }
+}
+@keyframes bird-enter { 
+  0% { opacity: 0; translate: var(--flight-x,-138%) 56%; rotate: var(--flight-tilt,-13deg); scale: 0.76; }
+  30% { opacity: 1; }
+  100% { opacity: 1; translate: 0px; rotate: 0deg; scale: 1; }
+}
+
+main .scene-art,main .visit-pin{position:relative!important;display:block!important;inset:auto!important;width:100%!important;height:auto!important;overflow:visible!important;opacity:1!important;visibility:visible!important}main .scene-art>.kj{position:relative!important;width:100%!important;max-width:none!important;height:auto!important;inset:auto!important;display:block!important;opacity:1!important}main .kj>svg:not(.fxl){display:block;width:100%;height:auto}.clock-image{position:relative;width:100%!important;aspect-ratio:1;margin:0!important}.clock-image img{position:absolute;inset:0;width:100%;height:100%}.clock-image .bird{position:absolute;width:18%;left:87%;top:6%}@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}#hero-title .ch,#hero-title>span{opacity:1!important;transform:none!important;clip-path:none!important}}</style><body class="home"><main id="work"><div class="stage"><div class="ko-arrive"><div class="clock-image ko-arrive"><img class="clock-dial" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzNjAgMzYwIiB3aWR0aD0iNzIwIiBoZWlnaHQ9IjcyMCIgZmlsbD0iIzA5MmIzYSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkFyaWFsLEhpcmFnaW5vIE1hcnUgR290aGljIFByb04sc2Fucy1zZXJpZiIgZm9udC13ZWlnaHQ9IjcwMCI+PHRpdGxlPuWLpOWLmeaZgumWk+ihqOOBrzUz6YCa44KK44CC5pep55Wq44Gu5L6L44GvN+aZguOBi+OCiTE25pmC44CCPC90aXRsZT48Y2lyY2xlIGN4PSIxODAiIGN5PSIxODAiIHI9IjE3OSIgZmlsbD0iI2ZmZmZmZiIvPjxjaXJjbGUgY3g9IjE4MCIgY3k9IjE4MCIgcj0iMTYwIiBmaWxsPSJub25lIiBzdHJva2U9IiNlNmY0ZmMiIHN0cm9rZS13aWR0aD0iMTAiLz48cGF0aCBkPSJNMzM0LjU1IDIyMS40MUExNjAgMTYwIDAgMCAxIDQxLjQ0IDI2MC4wMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjM2RiMWUzIiBzdHJva2Utd2lkdGg9IjExIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48Y2lyY2xlIGN4PSIxODAuMDAiIGN5PSIyMC4wMCIgcj0iNSIgZmlsbD0iIzNkYjFlMyIvPjx0ZXh0IHg9IjE4MC4wMCIgeT0iNTEuMCIgZm9udC1zaXplPSIyMCIgZmlsbD0iIzFiNWI3NiI+MDwvdGV4dD48Y2lyY2xlIGN4PSIyMjEuNDEiIGN5PSIyNS40NSIgcj0iMi43IiBmaWxsPSIjOTJkMGVmIi8+PGNpcmNsZSBjeD0iMjYwLjAwIiBjeT0iNDEuNDQiIHI9IjIuNyIgZmlsbD0iIzkyZDBlZiIvPjxjaXJjbGUgY3g9IjI5My4xNCIgY3k9IjY2Ljg2IiByPSIyLjciIGZpbGw9IiM5MmQwZWYiLz48Y2lyY2xlIGN4PSIzMTguNTYiIGN5PSIxMDAuMDAiIHI9IjIuNyIgZmlsbD0iIzkyZDBlZiIvPjxjaXJjbGUgY3g9IjMzNC41NSIgY3k9IjEzOC41OSIgcj0iMi43IiBmaWxsPSIjOTJkMGVmIi8+PGNpcmNsZSBjeD0iMzQwLjAwIiBjeT0iMTgwLjAwIiByPSI1IiBmaWxsPSIjM2RiMWUzIi8+PHRleHQgeD0iMzE2LjAwIiB5PSIxODcuMCIgZm9udC1zaXplPSIyMCIgZmlsbD0iIzFiNWI3NiI+NjwvdGV4dD48Y2lyY2xlIGN4PSIzMzQuNTUiIGN5PSIyMjEuNDEiIHI9IjkiIGZpbGw9IiMxYjViNzYiLz48Y2lyY2xlIGN4PSIzMzQuNTUiIGN5PSIyMjEuNDEiIHI9IjQiIGZpbGw9IndoaXRlIi8+PGNpcmNsZSBjeD0iMzE4LjU2IiBjeT0iMjYwLjAwIiByPSIyLjciIGZpbGw9IiNmZmZmZmYiLz48Y2lyY2xlIGN4PSIyOTMuMTQiIGN5PSIyOTMuMTQiIHI9IjIuNyIgZmlsbD0iI2ZmZmZmZiIvPjxjaXJjbGUgY3g9IjI2MC4wMCIgY3k9IjMxOC41NiIgcj0iMi43IiBmaWxsPSIjZmZmZmZmIi8+PGNpcmNsZSBjeD0iMjIxLjQxIiBjeT0iMzM0LjU1IiByPSIyLjciIGZpbGw9IiNmZmZmZmYiLz48Y2lyY2xlIGN4PSIxODAuMDAiIGN5PSIzNDAuMDAiIHI9IjUiIGZpbGw9IiMzZGIxZTMiLz48dGV4dCB4PSIxODAuMDAiIHk9IjMyMy4wIiBmb250LXNpemU9IjIwIiBmaWxsPSIjMWI1Yjc2Ij4xMjwvdGV4dD48Y2lyY2xlIGN4PSIxMzguNTkiIGN5PSIzMzQuNTUiIHI9IjIuNyIgZmlsbD0iI2ZmZmZmZiIvPjxjaXJjbGUgY3g9IjEwMC4wMCIgY3k9IjMxOC41NiIgcj0iMi43IiBmaWxsPSIjZmZmZmZmIi8+PGNpcmNsZSBjeD0iNjYuODYiIGN5PSIyOTMuMTQiIHI9IjIuNyIgZmlsbD0iI2ZmZmZmZiIvPjxjaXJjbGUgY3g9IjQxLjQ0IiBjeT0iMjYwLjAwIiByPSI5IiBmaWxsPSIjMWI1Yjc2Ii8+PGNpcmNsZSBjeD0iNDEuNDQiIGN5PSIyNjAuMDAiIHI9IjQiIGZpbGw9IndoaXRlIi8+PGNpcmNsZSBjeD0iMjUuNDUiIGN5PSIyMjEuNDEiIHI9IjIuNyIgZmlsbD0iIzkyZDBlZiIvPjxjaXJjbGUgY3g9IjIwLjAwIiBjeT0iMTgwLjAwIiByPSI1IiBmaWxsPSIjM2RiMWUzIi8+PHRleHQgeD0iNDQuMDAiIHk9IjE4Ny4wIiBmb250LXNpemU9IjIwIiBmaWxsPSIjMWI1Yjc2Ij4xODwvdGV4dD48Y2lyY2xlIGN4PSIyNS40NSIgY3k9IjEzOC41OSIgcj0iMi43IiBmaWxsPSIjOTJkMGVmIi8+PGNpcmNsZSBjeD0iNDEuNDQiIGN5PSIxMDAuMDAiIHI9IjIuNyIgZmlsbD0iIzkyZDBlZiIvPjxjaXJjbGUgY3g9IjY2Ljg2IiBjeT0iNjYuODYiIHI9IjIuNyIgZmlsbD0iIzkyZDBlZiIvPjxjaXJjbGUgY3g9IjEwMC4wMCIgY3k9IjQxLjQ0IiByPSIyLjciIGZpbGw9IiM5MmQwZWYiLz48Y2lyY2xlIGN4PSIxMzguNTkiIGN5PSIyNS40NSIgcj0iMi43IiBmaWxsPSIjOTJkMGVmIi8+PC9zdmc+" alt="勤務時間表は53通り。青い線は早番の一例で、7時から16時まで。" width="360" height="360"><img class="clock-label" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzNjAgMzYwIiB3aWR0aD0iNzIwIiBoZWlnaHQ9IjcyMCIgZmlsbD0iIzA5MmIzYSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkFyaWFsLEhpcmFnaW5vIE1hcnUgR290aGljIFByb04sc2Fucy1zZXJpZiIgZm9udC13ZWlnaHQ9IjcwMCI+PHRleHQgeD0iMTgwIiB5PSIxMTEiIGZvbnQtc2l6ZT0iMjQiIGxldHRlci1zcGFjaW5nPSIyIj7li6Tli5nmmYLplpPooajjga88L3RleHQ+Cgo8dGV4dCB4PSIxODAiIHk9IjIzMyIgZm9udC1zaXplPSIxOSIgZmlsbD0iIzFiNWI3NiI+5pep55Wq44Gu5L6LPC90ZXh0Pjx0ZXh0IHg9IjE4MCIgeT0iMjY0IiBmb250LXNpemU9IjI1IiBmaWxsPSIjMWI1Yjc2Ij43OjAw44CcMTY6MDA8L3RleHQ+PC9zdmc+" alt=""><img class="clock-line" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzNjAgMzYwIiB3aWR0aD0iNzIwIiBoZWlnaHQ9IjcyMCIgZmlsbD0iIzA5MmIzYSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkFyaWFsLEhpcmFnaW5vIE1hcnUgR290aGljIFByb04sc2Fucy1zZXJpZiIgZm9udC13ZWlnaHQ9IjcwMCI+PHBhdGggZD0iTTk4IDE5MiBRMTc4IDE4NyAyNjIgMTkxIiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmYwOTciIHN0cm9rZS13aWR0aD0iMTMiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjwvc3ZnPg==" alt=""><img class="clock-number" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzNjAgMzYwIiB3aWR0aD0iNzIwIiBoZWlnaHQ9IjcyMCIgZmlsbD0iIzA5MmIzYSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkFyaWFsLEhpcmFnaW5vIE1hcnUgR290aGljIFByb04sc2Fucy1zZXJpZiIgZm9udC13ZWlnaHQ9IjcwMCI+PHRleHQgeD0iMTUxIiB5PSIxOTAiIGZvbnQtc2l6ZT0iODgiIGxldHRlci1zcGFjaW5nPSItMyI+NTM8L3RleHQ+PHRleHQgeD0iMjMyIiB5PSIxODciIGZvbnQtc2l6ZT0iMjgiPumAmuOCijwvdGV4dD4KPC9zdmc+" alt=""><svg class="bird" viewBox="0 0 110 90" aria-hidden="true"><path fill="#92d0ef" d="M37 54Q6 43 4 30Q5 27 14 29Q-2 15 4 14L14 16Q4 6 7 4Q27 4 55 26L69 38Q82 17 96 36Q91 66 51 67L15 85Q8 87 16 75Q3 77 17 66Q-1 52 19 56Z"></path><circle cx="88" cy="34" r="2" fill="#092b3a"></circle><path fill="#eeaca8" d="M95 35l14 2-14 5Z"></path></svg></div></div></div></main></body></html>
